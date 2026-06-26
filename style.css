@@ -36,6 +36,7 @@ body {
   min-height: 100vh;
   display: flex;
   align-items: center;
+  position: relative;
 }
 
 .hero-layout {
@@ -509,6 +510,55 @@ body {
 .card-link:hover {
   gap: 0.75rem;
   color: #00D4FF;
+}
+
+/* Experiments Section */
+.experiments-section {
+  background: #0a0f1e;
+}
+
+.experiments-section .section-label {
+  color: #00D4FF;
+}
+
+.experiments-section .section-title {
+  color: #ffffff;
+}
+
+.experiments-section .gradient-text {
+  background: linear-gradient(90deg, #0066FF 0%, #00D4FF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.experiments-frame {
+  border-radius: 1rem;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+  background: #000;
+}
+
+.experiments-frame .demo-browser-bar {
+  background: #111827;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.experiments-frame .demo-dots span {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.experiments-frame .demo-url {
+  color: rgba(255, 255, 255, 0.35);
+}
+
+.experiments-video {
+  width: 100%;
+  display: block;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: #000;
 }
 
 /* Footer */
