@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spline Clean Render</title>
+    <link rel="stylesheet" href="./style.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden; /* Прибираємо скроли */
+            background-color: #ffffff; /* Задайте колір фону вашого проєкту */
+        }
+        .spline-container {
+            width: 100vw;
+            /* Робимо контейнер вищим за екран, щоб логотип Spline опустився нижче видимої зони */
+            height: calc(100vh + 80px); 
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+        /* Додатковий трюк, який іноді працює для приховування лого у Shadow DOM */
+        spline-viewer::part(logo) {
+            display: none !important;
+        }
+    </style>
+</head>
+<body>
+    <div class="spline-container">
+        <script type="module" src="https://unpkg.com/@splinetool/viewer@1.12.98/build/spline-viewer.js"></script>
+	<spline-viewer url="https://prod.spline.design/jhs4DWz-Ls2iWKul/scene.splinecode"></spline-viewer>
+    </div>
+</body>
+</html>
